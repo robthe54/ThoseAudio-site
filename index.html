@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T.H.o.S.E. Audio · Coming Soon</title>
+<meta name="description" content="Bolt-in speakers, tweeter pods and subwoofers for the Porsche 944. Coming soon from T.H.o.S.E. Audio.">
+<link rel="icon" href="images/crest.jpg">
+<style>
+  :root{
+    --ink:#151515; --paper:#fff; --stone:#f1f0ee; --rule:#dcdad6; --mute:#6b6966; --red:#b3121b;
+    --display:"Copperplate Gothic Light","Copperplate Gothic","Copperplate Gothic Bold",Copperplate,"Copperplate Gothic Std",Georgia,serif;
+    --body:"Helvetica Neue",Arial,system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  h1,h2,h3,.display,.btn,.tag{font-family:var(--display);font-variant:small-caps;letter-spacing:.06em;font-weight:normal}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  .topbar{background:#000;color:#fff}
+  .topbar .wrap{display:flex;align-items:center;gap:12px;height:64px}
+  .topbar img{height:44px;width:auto}
+  .topbar span{font-family:var(--display);font-size:20px;letter-spacing:.14em}
+  .topbar nav{margin-left:auto;display:flex;gap:24px}
+  .topbar nav a{text-decoration:none;font-family:var(--display);font-variant:small-caps;letter-spacing:.06em;opacity:.85}
+  .topbar nav a:hover{opacity:1}
+
+  .hero{background:#000;color:#fff;text-align:center;padding:56px 0 68px}
+  .hero img{width:300px;margin:0 auto 26px}
+  .soon{display:inline-block;font-family:var(--display);font-variant:small-caps;letter-spacing:.2em;font-size:15px;border:1px solid #fff;padding:6px 16px;margin-bottom:22px}
+  .hero h1{font-size:42px;margin:0 0 6px;cursor:pointer}
+  .motto{display:inline-block;font-family:var(--display);font-variant:small-caps;letter-spacing:.12em;color:#cfcfcf;border-bottom:2px solid var(--red);padding-bottom:6px;margin-bottom:18px}
+  .hero p{max-width:640px;margin:0 auto 26px;color:#d6d6d6}
+  .btn{display:inline-block;border:1.5px solid #fff;background:#fff;color:#000;padding:11px 22px;font-size:16px;text-decoration:none}
+  .btn:hover{opacity:.85}
+  .btn.dark{border-color:var(--ink);background:var(--ink);color:#fff}
+
+  .intro{text-align:center;padding:48px 0 8px}
+  .intro h2{font-size:30px;margin:0 0 10px}
+  .intro p{max-width:720px;margin:0 auto;color:#333}
+  .badges{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:36px 0 10px}
+  .badge{padding:22px 16px;text-align:center;border-right:1px solid var(--rule);font-size:14px;color:var(--mute)}
+  .badge:last-child{border-right:0}
+  .badge b{display:block;color:var(--ink);font-family:var(--display);font-variant:small-caps;letter-spacing:.06em;font-weight:normal;font-size:18px;margin-bottom:4px}
+
+  section.group{padding-top:40px}
+  .group h2{font-size:28px;text-align:center;margin:0 0 4px}
+  .group .sub{text-align:center;color:var(--mute);max-width:680px;margin:0 auto 24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+  .card{background:var(--stone);display:flex;flex-direction:column}
+  .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .card-body{padding:16px 18px 20px;flex:1;display:flex;flex-direction:column}
+  .kicker{font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:var(--mute)}
+  .card h3{font-size:24px;margin:4px 0 4px}
+  .card p{margin:0 0 12px;font-size:14px;color:#333;flex:1}
+  .tag{align-self:flex-start;font-size:13px;border:1px solid var(--ink);padding:3px 10px}
+
+  .packages{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .pkg{border:1px solid var(--rule);padding:18px 16px}
+  .pkg h3{font-size:20px;margin:0 0 8px}
+  .pkg ul{margin:0;padding-left:16px;font-size:14px;color:#333}
+  .pkg li{margin-bottom:3px}
+  .pkg li.new{font-weight:bold}
+
+  .notify{background:var(--stone);margin:56px 0 0;padding:40px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+  .notify h2{font-size:28px;margin:0 0 6px}
+  .notify p{margin:0;color:#333}
+
+  .foot{background:#000;color:#bbb;margin-top:60px;padding:30px 0;font-size:14px}
+  .foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  .foot a{text-decoration:none}
+
+  @media (max-width:900px){
+    .topbar nav{display:none}
+    .badges{grid-template-columns:1fr 1fr}
+    .packages{grid-template-columns:1fr 1fr}
+    .notify{grid-template-columns:1fr}
+    .hero h1{font-size:32px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar"><div class="wrap">
+  <img src="images/crest.jpg" alt="T.H.o.S.E. crest"><span>T.H.o.S.E. Audio</span>
+  <nav><a href="#tweeters">Tweeters</a><a href="#doors">Doors</a><a href="#subs">Subwoofers</a><a href="#packages">Packages</a><a href="#notify">Notify Me</a></nav>
+</div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <img src="images/crest.jpg" alt="T.H.o.S.E. crest: wings, crescent moons, stars and twin sirens">
+    <div class="soon">Coming Soon</div>
+    <h1 id="acronym" title="Click for another meaning">The Harmonic Order of Sound Engineers</h1>
+    <div class="motto">Ex tenebris sonus · out of darkness, sound</div>
+    <p>Bolt-in speakers, tweeter pods and subwoofers for the Porsche 944, designed in New Jersey and made to order. The Order is still in the workshop. Here's what's on the bench.</p>
+    <a class="btn" href="#notify">Tell Me When It Launches</a>
+  </div>
+</section>
+
+<section class="intro wrap">
+  <h2>Yes, the name is an acronym. No, we can't agree on what it stands for.</h2>
+  <p>Factory 944 speakers point at your shins. We're building a whole sound system that fits the car's original openings and screw holes, keeps the original grilles, and puts the sound where your ears are. Every part will come three ways: printed parts for DIY, finished parts with inserts and hardware fitted, or complete with drivers installed.</p>
+  <div class="badges">
+    <div class="badge"><b>No Cutting</b>Factory openings and existing screw holes only</div>
+    <div class="badge"><b>Keeps the Grille</b>Your 944 still looks like a 944</div>
+    <div class="badge"><b>Made to Order</b>Printed or cut when you order</div>
+    <div class="badge"><b>Three Ways to Buy</b>Parts, Finished, or Complete</div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="group" id="tweeters">
+    <h2>Tweeter Pods</h2>
+    <p class="sub">A-pillar pods shaped from a 3D scan of the 944's pillar trim. Installs with the original screw.</p>
+    <div class="grid">
+      <div class="card"><img src="images/lux-fixed.jpg" alt="Lux Fixed tweeter pods"><div class="card-body"><div class="kicker">Dome · angled 15°</div><h3>Lux Fixed</h3><p>A solid angled pod. The dome tweeter twists in and locks, aimed at the listener.</p><span class="tag">Coming Soon</span></div></div>
+      <div class="card"><img src="images/lux-swivel.jpg" alt="Lux Swivel tweeter pods"><div class="card-body"><div class="kicker">Dome · adjustable ±15°</div><h3>Lux Swivel</h3><p>A ball-joint pod with a built-in grille. Aim each tweeter wherever you like, then lock it.</p><span class="tag">Coming Soon</span></div></div>
+      <div class="card"><img src="images/lux-amt.jpg" alt="Lux AMT tweeter pods"><div class="card-body"><div class="kicker">Air motion transformer · angled 20°</div><h3>Lux AMT</h3><p>A solid angled pod with a shallow cup for an AMT tweeter: wide, airy treble without glue.</p><span class="tag">Coming Soon</span></div></div>
+      <div class="card"><img src="images/lux-custom.jpg" alt="Lux Custom: a grinning cat face on a fish, because your pod could be anything"><div class="card-body"><div class="kicker">Your tweeter</div><h3>Lux Custom</h3><p>Tell us the tweeter you own, and we'll draw a pod around it on the same scanned base.</p><span class="tag">Coming Soon</span></div></div>
+    </div>
+  </section>
+
+  <section class="group" id="doors">
+    <h2>Doors</h2>
+    <p class="sub">Midbass in the factory 4×6 opening, and real bass hidden in the door pocket.</p>
+    <div class="grid">
+      <div class="card"><img src="images/twin-sirens.jpg" alt="Twin Sirens door pods"><div class="card-body"><div class="kicker">Door pods · two drivers per door</div><h3>Twin Sirens</h3><p>Two angled midbass drivers in the factory 4×6 opening, under the original grille. No cutting.</p><span class="tag">Coming Soon</span></div></div>
+      <div class="card"><img src="images/undertow.jpg" alt="Undertow door pocket bass enclosure"><div class="card-body"><div class="kicker">Door pocket woofers</div><h3>Undertow</h3><p>A ported bass box that fills the door pocket under the armrest, hung from the armrest's own screws.</p><span class="tag">Coming Soon</span></div></div>
+    </div>
+  </section>
+
+  <section class="group" id="subs">
+    <h2>Subwoofers &amp; Crossovers</h2>
+    <p class="sub">Small subs under the dash, 8-inch subs in the rear cubbies, and crossovers to tie it all together.</p>
+    <div class="grid">
+      <div class="card"><img src="images/proteus-deep.jpg" alt="Proteus Deep under-dash subwoofers"><div class="card-body"><div class="kicker">Under-dash subwoofers</div><h3>Proteus Deep</h3><p>Sealed wedges that tuck into the footwell corners and fill in the bottom octave.</p><span class="tag">Coming Soon</span></div></div>
+      <div class="card"><img src="images/leviathan.jpg" alt="Leviathan cubby subwoofer"><div class="card-body"><div class="kicker">Trunk cubby subwoofer</div><h3>Leviathan</h3><p>A sealed 8-inch box shaped to the rear cubby, copied from a proven competition design. No two of its walls are parallel.</p><span class="tag">Coming Soon</span></div></div>
+      <div class="card"><img src="images/conductor.jpg" alt="The Conductor passive crossovers"><div class="card-body"><div class="kicker">Passive crossovers · 2, 3 or 4-way</div><h3>The Conductor</h3><p>Matched crossovers that run the whole front stage from two channels of an ordinary amp.</p><span class="tag">Coming Soon</span></div></div>
+    </div>
+  </section>
+
+  <section class="group" id="packages">
+    <h2>Packages: Join the Order</h2>
+    <p class="sub">Each package adds one more voice. Matched crossovers included.</p>
+    <div class="packages">
+      <div class="pkg"><h3>The Initiate</h3><ul><li class="new">Tweeter pods</li><li class="new">Twin Sirens door pods</li></ul></div>
+      <div class="pkg"><h3>The Adept</h3><ul><li>Tweeter pods</li><li>Twin Sirens door pods</li><li class="new">Undertow door woofers</li></ul></div>
+      <div class="pkg"><h3>The Keeper</h3><ul><li>Tweeter pods</li><li>Twin Sirens door pods</li><li>Undertow door woofers</li><li class="new">Proteus Deep under-dash subs</li></ul></div>
+      <div class="pkg"><h3>The High Order</h3><ul><li>Everything in The Keeper</li><li class="new">One Leviathan cubby sub</li></ul></div>
+      <div class="pkg"><h3>The Full Order</h3><ul><li>Everything in The Keeper</li><li class="new">Two Leviathan cubby subs</li></ul></div>
+    </div>
+  </section>
+
+  <section class="notify" id="notify">
+    <div>
+      <h2>Be First in Line</h2>
+      <p>Send us a note and we'll tell you when ordering opens. Tell us your model and year, and which parts you're most interested in. It helps us decide what to build first.</p>
+    </div>
+    <a class="btn dark" href="mailto:hello@thoseaudio.com?subject=Notify%20me%20when%20THOSE%20Audio%20launches&body=My%20944%20(model%20and%20year)%3A%0AParts%20I'm%20interested%20in%3A%0A">Email hello@thoseaudio.com</a>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span>T.H.o.S.E. Audio (<span id="acronym-foot">The Harmonic Order of Sound Engineers</span>) · thoseaudio.com · Englewood, NJ</span>
+  <span>Images are design renders. Products and details may change before launch.</span>
+</div></footer>
+
+<script>
+  const ACRONYMS = [
+    "The Harmonic Order of Sound Engineers",
+    "The Happiness of Stealth Enclosures",
+    "The Hidden Order of Subwoofer Enthusiasts",
+    "The Hallowed Order of Speaker Enthusiasts",
+    "The Honorable Order of Shallow Enclosures",
+    "The Hermetic Order of Sealed Enclosures",
+    "The House of Sirens & Echoes",
+    "The Humble Order of Sonic Eccentrics",
+    "The Heretical Order of Sound Explorers",
+    "The Haunted Orchestra of Stealth Electronics",
+    "The Harmonious Order of Siren Engineers",
+    "The Hushed Order of Subtle Excursion"
+  ];
+  function pick() {
+    let last = null;
+    try { last = sessionStorage.getItem("those-acronym"); } catch (e) {}
+    const pool = ACRONYMS.filter(a => a !== last);
+    const a = pool[Math.floor(Math.random() * pool.length)];
+    try { sessionStorage.setItem("those-acronym", a); } catch (e) {}
+    document.getElementById("acronym").textContent = a;
+    document.getElementById("acronym-foot").textContent = a;
+    document.title = "T.H.o.S.E. Audio · " + a + " · Coming Soon";
+  }
+  pick();
+  document.getElementById("acronym").addEventListener("click", pick);
+</script>
+</body>
+</html>
